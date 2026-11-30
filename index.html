@@ -18,14 +18,18 @@
     <div class="hudRight">
       <div class="stat"><small>HULL</small><strong id="lives">♥ ♥ ♥</strong></div>
       <div class="stat"><small>WAVE</small><strong id="wave">01</strong></div>
+      <div class="stat compact"><small>WEAPON</small><strong id="weapon">LASER I</strong></div>
       <button class="iconBtn" id="pauseBtn" aria-label="Pause">Ⅱ</button>
       <button class="iconBtn" id="muteBtn" aria-label="Mute sound">♫</button>
     </div>
   </div>
   <div id="toast"></div>
+  <div id="bossHud" class="bossHud hidden"><div class="bossTitle">CAPITAL SHIP <span id="bossPhase">PHASE 1</span></div><div class="bossTrack"><div id="bossHealth"></div></div></div>
+  <div id="runHud"><span id="combo">COMBO x1</span><span id="overdrive">OVERDRIVE 0%</span><span id="dashStatus">DASH READY</span></div>
+  <div id="floatLayer"></div>
   <div id="bottomTip">MOVE: WASD / ARROWS &nbsp; • &nbsp; FIRE: SPACE &nbsp; • &nbsp; PAUSE: P</div>
   <div id="mobileControls">
-    <div class="pad"><button class="touch" data-key="ArrowLeft">‹</button><button class="touch" data-key="ArrowRight">›</button></div>
+    <div class="pad"><button class="touch" data-key="ArrowLeft">‹</button><button class="touch" data-key="ArrowRight">›</button><button class="touch dash" id="dashBtn">DASH</button></div>
     <div class="pad"><button class="touch" data-key="ArrowUp">⌃</button><button class="touch fire" data-key="Space">FIRE</button></div>
   </div>
   <div id="overlay">
@@ -33,8 +37,11 @@
       <div class="eyebrow">DEEP SPACE • SURVIVAL PROTOCOL</div>
       <h1>STAR<span>FALL</span></h1>
       <p class="subtitle">The stars are beautiful. The incoming asteroid field is not. Pilot your ship, blast through the swarm, and survive as long as you can.</p>
-      <div class="rules"><span>✦ +10 asteroid</span><span>✦ +30 drone</span><span>✦ collect power-ups</span></div>
+      <div class="rules"><span>✦ Boss every 5 waves</span><span>✦ Chain kills for combos</span><span>✦ Upgrade between waves</span></div>
+      <div class="modeRow"><button class="secondary" id="classicBtn">STANDARD RUN</button><button class="secondary" id="dailyBtn">DAILY RUN</button></div>
+      <div class="shipSelect" id="shipSelect"></div>
       <button class="primary" id="startBtn">LAUNCH MISSION</button>
+      <div class="leaderboard" id="leaderboard"></div>
       <div class="hint">WASD / ARROWS to move · SPACE to fire · P to pause</div>
     </div>
     <div class="panel hidden" id="pausePanel">
@@ -46,9 +53,11 @@
     <div class="panel hidden" id="overPanel">
       <div class="eyebrow">MISSION TERMINATED</div><h1>GAME <span>OVER</span></h1>
       <p class="subtitle" id="finalText">Your ship has been lost in the asteroid field.</p>
-      <div class="rules"><span id="finalScore">SCORE 000000</span><span id="finalBest">BEST 000000</span></div>
-      <button class="primary" id="againBtn">PLAY AGAIN</button>
+      <div class="rules"><span id="finalScore">SCORE 000000</span><span id="finalBest">BEST 000000</span><span id="finalStats">ACCURACY 0%</span></div>
+      <div id="runResultBoard"></div><button class="primary" id="againBtn">PLAY AGAIN</button>
     </div>
+  </div>
+<div class="panel hidden" id="hangarPanel"><div class="eyebrow">TACTICAL HANGAR</div><h1>CHOOSE <span>UPGRADE</span></h1><p class="subtitle">Select one perk for the next stretch of your run.</p><div id="perkChoices" class="perkChoices"></div></div>
   </div>
 </div>
 <script src="script.js" defer></script>
