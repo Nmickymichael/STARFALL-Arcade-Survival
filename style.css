@@ -35,3 +35,33 @@ h1 span{color:var(--pink)}.subtitle{color:#b7c8e1;line-height:1.55;font-size:14p
 #rotatePrompt button{border:0;border-radius:12px;padding:12px 20px;font-weight:900;background:#58e7ff;color:#06101d}
 @keyframes rotatePhone{50%{transform:rotate(90deg)}}
 @media (orientation:portrait) and (max-width:900px) and (pointer:coarse){body.rotation-needed #rotatePrompt{display:grid}}
+
+
+/* STARFALL: advanced combat HUD, tactical hangar and touch controls */
+.compact{min-width:76px}.compact strong{font-size:12px!important}
+.bossHud{position:absolute;top:88px;left:50%;transform:translateX(-50%);width:min(54%,480px);z-index:3;text-align:center}
+.bossTitle{display:flex;justify-content:space-between;color:#ff9dbd;font-size:10px;font-weight:1000;letter-spacing:2px;margin-bottom:5px;text-shadow:0 0 12px #ff3d8b}
+.bossTrack{height:10px;border:1px solid #ff79a8;background:#260d24;border-radius:10px;overflow:hidden;box-shadow:0 0 18px #ff3d8b55}
+#bossHealth{height:100%;width:100%;background:linear-gradient(90deg,#ff3b79,#ffb45c);transition:width .12s}
+#runHud{position:absolute;top:clamp(62px,10vh,90px);left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2;pointer-events:none;white-space:nowrap}
+#runHud span{font-size:10px;font-weight:1000;letter-spacing:1px;padding:6px 9px;border-radius:20px;border:1px solid #58e7ff55;background:#071226c9;color:#a9f5ff}
+#runHud #combo{color:#ffd166;border-color:#ffd16666}
+#runHud #overdrive.active{color:#ff9bc5;border-color:#ff4fa3;box-shadow:0 0 18px #ff4fa366}
+#floatLayer{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+.floatText{position:absolute;font-weight:1000;font-size:15px;letter-spacing:1px;color:#fff4bd;text-shadow:0 0 12px #ffad55;animation:floatUp .8s ease-out forwards}
+@keyframes floatUp{to{transform:translateY(-48px) scale(1.15);opacity:0}}
+.modeRow{display:flex;justify-content:center;gap:8px;margin:12px 0}
+.shipSelect{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:12px 0}
+.shipChoice{border:1px solid #48658a;background:#101d35;color:#cfe6ff;border-radius:10px;padding:8px 10px;font-size:10px;font-weight:900}
+.shipChoice.selected{border-color:#58e7ff;background:#12344a;box-shadow:0 0 14px #58e7ff33}
+.shipChoice:disabled{opacity:.35}
+.leaderboard{margin-top:15px;text-align:left;border-top:1px solid #344c70;padding-top:10px;color:#a9bfdc;font-size:10px}
+.leaderboard h3{font-size:10px;letter-spacing:2px;color:#58e7ff;margin:0 0 6px}
+.leaderboard ol{margin:0;padding-left:22px;display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
+.perkChoices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}
+.perkCard{min-height:125px;padding:12px 8px;border:1px solid #58e7ff66;border-radius:13px;background:#10213d;color:#eaf7ff;cursor:pointer}
+.perkCard strong{display:block;color:#58e7ff;font-size:12px;margin:8px 0}
+.perkCard small{font-size:10px;line-height:1.35;color:#a9bfdc}
+.dash{width:58px;height:58px;font-size:10px!important;letter-spacing:1px;color:#ffd166;border-color:#ffd16699}
+#runResultBoard{margin:12px 0 18px;text-align:left;color:#b8cbe4;font-size:11px}
+@media(max-width:700px),(pointer:coarse){#runHud{top:58px;gap:4px}#runHud span{font-size:8px;padding:5px 6px}.bossHud{top:96px;width:70%}.compact{display:none}.perkChoices{grid-template-columns:1fr}.perkCard{min-height:75px;text-align:left}.panel{max-height:92dvh;overflow:auto}}
