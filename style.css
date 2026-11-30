@@ -1,0 +1,37 @@
+:root{--bg:#070b18;--panel:rgba(13,21,43,.88);--cyan:#58e7ff;--pink:#ff4fa3;--gold:#ffd166;--text:#edf7ff;--muted:#8fa7c7}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;touch-action:none}
+body{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 110%,#15234a 0%,#090f22 45%,#050812 100%)}
+#gameShell{position:relative;width:min(100vw,calc(100vh * 1.6));height:min(100vh,calc(100vw / 1.6));min-height:300px;overflow:hidden;background:#070b18;box-shadow:0 0 70px #1b3a6b55;border:1px solid #263d66}
+canvas{display:block;width:100%;height:100%;background:transparent}
+.hud{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;padding:clamp(9px,2vw,20px);pointer-events:none;gap:8px}
+.stat{min-width:74px;padding:8px 12px;border:1px solid #5ce5ff40;background:#071226b8;border-radius:12px;backdrop-filter:blur(8px);box-shadow:0 0 20px #39d9ff12}
+.stat small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-weight:800}.stat strong{font-size:clamp(15px,2.2vw,23px);letter-spacing:1px}
+.hudLeft,.hudRight{display:flex;gap:7px}.hudRight{align-items:flex-start}
+#lives{color:#ff6f9f;letter-spacing:2px}
+.iconBtn{pointer-events:auto;border:1px solid #5ce5ff55;color:var(--cyan);background:#09152bdc;border-radius:10px;width:39px;height:39px;font-size:17px;cursor:pointer}
+#overlay{position:absolute;inset:0;display:grid;place-items:center;padding:18px;background:linear-gradient(180deg,#05091655,#050916c9);z-index:4}
+.panel{width:min(92%,490px);padding:clamp(20px,4vw,36px);text-align:center;border:1px solid #55dcff55;border-radius:22px;background:linear-gradient(145deg,#101e3aee,#090f20f2);box-shadow:0 20px 80px #0009,0 0 45px #35cfff18;backdrop-filter:blur(14px)}
+.eyebrow{font-size:10px;font-weight:900;letter-spacing:4px;color:var(--cyan);margin-bottom:8px}
+h1{font-size:clamp(35px,8vw,64px);line-height:.95;margin:0 0 12px;letter-spacing:-3px;font-weight:1000;text-shadow:0 0 28px #55eaff66}
+h1 span{color:var(--pink)}.subtitle{color:#b7c8e1;line-height:1.55;font-size:14px;margin:0 auto 20px;max-width:360px}
+.rules{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0 22px}.rules span{font-size:11px;color:#c5d9f4;border:1px solid #40577a;border-radius:30px;padding:6px 10px;background:#12203b}
+.primary{border:0;border-radius:12px;padding:13px 27px;font-weight:950;letter-spacing:1.5px;color:#06101d;background:linear-gradient(90deg,var(--cyan),#91f5ff);box-shadow:0 8px 25px #37dfff44;cursor:pointer;font-size:13px}
+.primary:active{transform:translateY(1px)}.secondary{border:1px solid #4a668d;background:#111d35;color:#dcecff;border-radius:11px;padding:11px 18px;font-weight:800;cursor:pointer}
+.hidden{display:none!important}.hint{color:#8da4c4;font-size:11px;margin-top:16px}
+#toast{position:absolute;top:20%;left:50%;transform:translateX(-50%);font-weight:1000;letter-spacing:3px;color:var(--gold);text-shadow:0 0 20px #ffd166aa;pointer-events:none;opacity:0;transition:opacity .2s;z-index:2}
+#mobileControls{position:absolute;inset:auto 0 12px;display:none;justify-content:space-between;padding:0 18px;pointer-events:none;z-index:3}
+.pad{display:flex;gap:10px}.touch{pointer-events:auto;width:58px;height:58px;border-radius:50%;border:1px solid #67eaff88;background:#08182bc9;color:#bdf7ff;font-size:22px;font-weight:900;box-shadow:0 0 18px #3be5ff22;touch-action:none}
+.touch.fire{width:70px;height:70px;border-color:#ff65ad99;color:#ff9bc5;background:#32142dbb;font-size:12px;letter-spacing:1px}
+#bottomTip{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font-size:10px;color:#8ca4c4;letter-spacing:1px;pointer-events:none;white-space:nowrap}
+@media(max-width:700px),(pointer:coarse){#gameShell{width:100vw;height:100dvh;min-height:0;border:0}.hud{padding:10px}.stat{padding:6px 9px;min-width:63px}.stat small{font-size:8px}.iconBtn{width:35px;height:35px}#mobileControls{display:flex}#bottomTip{display:none}.panel{padding:24px 18px}}
+@media(orientation:portrait) and (max-width:700px){#gameShell{height:100dvh;width:100vw}canvas{height:100%}}
+
+/* Mobile landscape guidance; rotation is requested only after a player taps Launch. */
+#rotatePrompt{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:24px;background:#050812f5;text-align:center}
+#rotatePrompt .rotateCard{max-width:340px;padding:26px;border:1px solid #58e7ff66;border-radius:22px;background:#101e3a}
+#rotatePrompt .rotateIcon{font-size:58px;animation:rotatePhone 2s ease-in-out infinite}
+#rotatePrompt h2{margin:12px 0;color:#edf7ff}
+#rotatePrompt p{color:#b7c8e1;font-size:13px;line-height:1.5}
+#rotatePrompt button{border:0;border-radius:12px;padding:12px 20px;font-weight:900;background:#58e7ff;color:#06101d}
+@keyframes rotatePhone{50%{transform:rotate(90deg)}}
+@media (orientation:portrait) and (max-width:900px) and (pointer:coarse){body.rotation-needed #rotatePrompt{display:grid}}
