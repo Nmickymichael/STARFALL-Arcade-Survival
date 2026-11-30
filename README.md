@@ -9,16 +9,17 @@ Open the deployed game in a modern desktop or mobile browser. The game is built 
 ## Features
 
 - **Wave-based survival:** enemy pressure increases as you progress.
-- **Capital ship encounters:** a boss appears every fifth wave, with multiple phases, a health bar, and a telegraphed laser attack.
+- **Capital ship encounters:** a distinct boss replaces regular formations every fifth wave, with progressively higher health, faster attack cycles, aimed bursts, expanding spread patterns, horizontal sweep movement, a health bar, and a telegraphed laser attack. Defeating it awards a wave-scaled score bonus and a guaranteed power-up drop.
 - **Enemy archetypes:** standard fighters, fast kamikaze interceptors, shielded cruisers, and splitters that release smaller drones.
 - **Weapon progression:** upgrade through Single Laser, Twin Blasters, Spread Shot, and Plasma Beam.
 - **Overdrive:** consecutive kills charge a temporary rapid-fire and invulnerability boost.
-- **Combo scoring:** chain eliminations to build x2, x4, and x8 score multipliers. Taking hull damage breaks the chain.
+- **Combo scoring:** consecutive eliminations build a decaying x2–x8 multiplier; the chain expires after 3.2 seconds or resets on hull damage.
+- **Floating score popups:** enemy defeats show awarded points and the active multiplier.
 - **Near-miss rewards:** narrowly evade incoming projectiles to earn bonus points.
 - **Tactical Hangar:** choose one of three randomly offered perks at upgrade intervals.
 - **Unlockable ships:** earn lifetime points to unlock the faster Interceptor and the four-hull Dreadnought.
 - **Phase Dash:** use a cooldown-based dash to escape dangerous patterns.
-- **Arcade feedback:** particles, thruster trails, impact hit-stop, screen shake, and floating score callouts.
+- **Arcade feedback:** particles, thruster trails, impact hit-stop, subtle camera shake on hull damage, boss explosions, and EMP impacts, plus floating score callouts.
 - **Daily Run:** play a date-seeded challenge with the same random sequence for that day.
 - **Local leaderboard:** keep a top-five score list with wave and accuracy statistics in the current browser.
 
