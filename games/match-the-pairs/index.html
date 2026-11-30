@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a1c">
+  <title>Match the Pairs — Play a game while you wait</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <p class="eyebrow">A LITTLE BREAK</p>
+      <h1>Play a game <span>while you wait.</span></h1>
+      <p class="intro">Find all eight matching pairs. Flip two cards, remember what you see, and beat your best move count.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Game statistics">
+      <div class="score"><span>PAIRS MATCHED</span><strong id="matched">0 / 8</strong></div>
+      <div class="score"><span>TOTAL MOVES</span><strong id="moves">0</strong></div>
+      <button id="reset" class="reset" type="button">↻ <span>Reset game</span></button>
+    </section>
+
+    <section id="board" class="board" aria-label="Memory cards"></section>
+    <p id="message" class="message" role="status" aria-live="polite">Choose any card to begin.</p>
+    <footer>Take your time. Every pair is hiding in plain sight.</footer>
+  </main>
+</body>
+</html>
