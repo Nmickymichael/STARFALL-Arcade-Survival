@@ -13,7 +13,7 @@ Open the deployed game in a modern desktop or mobile browser. The game is built 
 - **Enemy archetypes:** standard fighters, fast kamikaze interceptors, shielded cruisers, and splitters that release smaller drones.
 - **Weapon progression:** upgrade through Single Laser, Twin Blasters, Spread Shot, and Plasma Beam.
 - **Overdrive:** consecutive kills charge a temporary rapid-fire and invulnerability boost.
-- **Combo scoring:** consecutive eliminations build a decaying x2–x8 multiplier; the chain expires after 3.2 seconds or resets on hull damage.
+- **Combo scoring:** consecutive eliminations build a decaying x2–x8 multiplier; the chain expires after 2.8 seconds or resets on hull damage.
 - **Floating score popups:** enemy defeats show awarded points and the active multiplier.
 - **Near-miss rewards:** narrowly evade incoming projectiles to earn bonus points.
 - **Tactical Hangar:** choose one of three randomly offered perks at upgrade intervals.
