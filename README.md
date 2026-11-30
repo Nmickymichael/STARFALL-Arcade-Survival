@@ -54,13 +54,6 @@ Lifetime points, unlocked ships, best score, and leaderboard entries are stored 
 └── README.md    # Project documentation
 ```
 
-## Run locally
-
-1. Clone or download this repository.
-2. Open `index.html` in a modern browser.
-
-For the most consistent local testing, serve the folder with a simple static web server.
-
 ## Technology
 
 - HTML5 Canvas
@@ -76,10 +69,8 @@ No framework, package installation, or external asset library is required.
 - Leaderboards and unlocks are local-only. They are not tamper-proof and should not be treated as a competitive global ranking.
 - Automatic landscape locking depends on browser support and permission.
 
-## Repository
+## Author
 
-[github.com/Nmickymichael/STARFALL-Arcade-Survival](https://github.com/Nmickymichael/STARFALL-Arcade-Survival)
+Developed by Mickoryn
 
----
-
-**Developed by Mickoryn.**
+© 2026 Mickoryn. All rights reserved.
