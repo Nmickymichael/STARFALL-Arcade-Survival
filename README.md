@@ -79,3 +79,26 @@ No framework, package installation, or external asset library is required.
 ## Repository
 
 [github.com/Nmickymichael/STARFALL-Arcade-Survival](https://github.com/Nmickymichael/STARFALL-Arcade-Survival)
+
+
+## Bonus mini-game: Match the Pairs
+
+A small memory game is included separately at [games/match-the-pairs](games/match-the-pairs/). It does not replace or alter the STARFALL arcade-survival experience.
+
+To play it locally, open `games/match-the-pairs/index.html` in a browser. It uses its own standalone HTML, CSS, and JavaScript files and has no build step or dependencies.
+
+## Full repository structure
+
+```text
+.
+├── index.html
+├── style.css
+├── script.js
+├── games/
+│   └── match-the-pairs/
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       └── README.md
+└── README.md
+```
