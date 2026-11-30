@@ -79,3 +79,7 @@ No framework, package installation, or external asset library is required.
 ## Repository
 
 [github.com/Nmickymichael/STARFALL-Arcade-Survival](https://github.com/Nmickymichael/STARFALL-Arcade-Survival)
+
+---
+
+**Developed by Mickoryn.**
