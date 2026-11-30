@@ -67,3 +67,12 @@ h1 span{color:var(--pink)}.subtitle{color:#b7c8e1;line-height:1.55;font-size:14p
 @media(max-width:700px),(pointer:coarse){#runHud{top:58px;gap:4px}#runHud span{font-size:8px;padding:5px 6px}.bossHud{top:96px;width:70%}.compact{display:none}.perkChoices{grid-template-columns:1fr}.perkCard{min-height:75px;text-align:left}.panel{max-height:92dvh;overflow:auto}}
 
 #runHud .comboHud{display:flex;align-items:center;gap:8px;min-width:112px;padding:6px 9px;border:1px solid #ffd16666;background:#071226df;border-radius:20px;color:#ffd166}#runHud .comboHud.hidden{display:none!important}#runHud .comboHud strong{font-size:10px;letter-spacing:1px;color:#ffd166}#runHud .comboTrack{display:block;width:42px;height:4px;overflow:hidden;border-radius:8px;background:#6b542b}#runHud .comboTrack i{display:block;width:100%;height:100%;border-radius:8px;background:linear-gradient(90deg,#ffd166,#fff0a8);transform-origin:left center}@media(max-width:700px),(pointer:coarse){#runHud .comboHud{min-width:94px;padding:5px 7px;gap:5px}#runHud .comboHud strong{font-size:8px}#runHud .comboTrack{width:30px}}
+
+
+/* Boss/combo feedback polish */
+.bossHud{filter:drop-shadow(0 4px 12px #0008)}
+.bossTrack{box-shadow:0 0 18px #ff3d8b55,inset 0 1px 3px #0009}
+#bossHealth{background:linear-gradient(90deg,#ff3b79 0%,#ff795e 58%,#ffd166 100%);box-shadow:0 0 12px #ff6b9e88}
+#runHud .comboTrack i{transition:transform .08s linear}
+.floatText{white-space:nowrap;will-change:transform,opacity}
+@media(max-width:700px),(pointer:coarse){.bossHud{top:100px;width:min(76%,420px)}}
